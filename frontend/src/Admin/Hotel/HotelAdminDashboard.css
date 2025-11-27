@@ -1,0 +1,287 @@
+.hotel-admin-dashboard-notification-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.5rem;
+  transition: color 0.2s;
+}
+.hotel-admin-dashboard-notification-icon:hover {
+  color: #FFD700;
+}
+html, body {
+	overflow-y: auto !important;
+  overflow-x: hidden !important;
+	width: 100vw;
+	height: 100vh;
+	margin: 0;
+	padding: 0;
+}
+/* Root container for the hotel admin dashboard */
+
+.hotel-admin-dashboard-root {
+	background: #fff;
+	min-height: 100vh;
+	color: #b48a2c;
+	width: 100vw;
+}
+
+/* Sidebar styles */
+.hotel-admin-dashboard-sidebar {
+  width: 220px;
+  background: #4b2e06;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 2.5rem;
+  position: fixed;
+  top: 70px;
+  left: 0;
+  bottom: 0;
+  z-index: 99;
+}
+
+/* Sidebar buttons */
+.hotel-admin-dashboard-sidebar-btn {
+  width: 180px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0.8rem 1rem;
+  margin: 0.4rem 0;
+  border-radius: 12px;
+  border: none;
+  background: #4b2e06;
+  color: #fff;
+  font-weight: 500;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.50);
+  transition: all 0.2s ease-in-out;
+}
+
+/* Icon before text */
+.sidebar-icon {
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+}
+
+/* Active button */
+.hotel-admin-dashboard-sidebar-btn.selected {
+  background: #fff;
+  color: #000;
+}
+
+/* Active icon */
+.hotel-admin-dashboard-sidebar-btn.selected .sidebar-icon {
+  color: #000;
+}
+
+/* Hover effect */
+.hotel-admin-dashboard-sidebar-btn:hover {
+  filter: brightness(1.1);
+}
+
+/* Main content area */
+.hotel-admin-dashboard-main {
+  flex: 1;
+  min-width: 0;
+  margin-left: 220px;
+  padding-top: 70px;
+  overflow-y: auto; 
+  overflow-x: hidden;
+}
+
+/* Top nav bar */
+.hotel-admin-dashboard-nav {
+	width: 100vw;
+	background: #4b2e06;
+	padding: 1rem 0 1rem 0;
+	position: fixed;
+	top: 0;
+	left: 0;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.50);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	z-index: 100;
+}
+
+.hotel-admin-dashboard-home-icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  caret-color: transparent;
+}
+
+.hotel-admin-dashboard-logo {
+  height: 50px; 
+  object-fit: contain;
+}
+
+.hotel-admin-dashboard-logout-btn {
+	position: absolute;
+	top: 0.5rem;
+	right: 1rem;
+}
+
+/* Notification panel */
+.hotel-admin-dashboard-notification-panel {
+  position: absolute;
+  right: 1rem;
+  top: 3.4rem;
+  width: 320px;
+  max-height: 420px;
+  background: #fff;
+  color: #222;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  z-index: 120;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.hotel-admin-dashboard-notification-panel-header {
+  padding: 0.8rem 1rem;
+  background: #f7f3ea;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.hotel-admin-dashboard-notification-panel-close {
+  border: none;
+  background: transparent;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.hotel-admin-dashboard-notification-panel-body {
+  padding: 0.6rem 0.6rem;
+  overflow-y: auto;
+}
+.hotel-admin-dashboard-notification-item {
+  padding: 0.6rem;
+  border-bottom: 1px solid #f0efe8;
+  display: flex;
+  flex-direction: column;
+}
+.hotel-admin-dashboard-notification-item-text {
+  font-size: 0.95rem;
+  color: #222;
+}
+.hotel-admin-dashboard-notification-item-meta {
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 0.25rem;
+}
+.hotel-admin-dashboard-notification-empty {
+  padding: 1rem;
+  color: #666;
+  text-align: center;
+}
+
+.hotel-admin-dashboard-notification-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #ff4d4f;
+  color: #fff;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 999px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Toast overlay */
+.hotel-admin-dashboard-toast-container {
+  position: fixed;
+  right: 1rem;
+  top: 4.5rem; /* below the top nav */
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  z-index: 200;
+}
+.hotel-admin-dashboard-toast {
+  background: #fff;
+  border-left: 4px solid #b48a2c;
+  padding: 0.6rem 0.8rem;
+  min-width: 240px;
+  max-width: 360px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.hotel-admin-dashboard-toast-body {
+  display: flex;
+  flex-direction: column;
+}
+.hotel-admin-dashboard-toast-text {
+  font-size: 0.95rem;
+  color: #333;
+}
+.hotel-admin-dashboard-toast-close {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #666;
+}
+
+.hotel-admin-dashboard-logout-btn-actual {
+  margin: 1rem;
+  padding: 0.5rem 1.5rem;
+  border-radius: 8px;
+  border: none;
+  background: none;
+  color: #FFF;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.50);
+  transition: background 0.2s, color 0.2s;
+}
+
+.hotel-admin-dashboard-logout-btn-actual:hover {
+  filter: brightness(1.2);
+}
+
+.hotel-admin-dashboard-home-btn {
+	position: absolute;
+	top: 1.2rem;
+	left: 2rem;
+}
+.hotel-admin-dashboard-home-btn-actual {
+	background: #FFD700;
+	color: #222;
+	border: none;
+	border-radius: 8px;
+	padding: 0.5rem 1.2rem;
+	font-weight: bold;
+	font-size: 1rem;
+	cursor: pointer;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.50);
+	letter-spacing: 1px;
+	transition: background 0.2s, color 0.2s;
+}
+.hotel-admin-dashboard-home-btn-actual:hover {
+	background: #222;
+	color: #FFD700;
+}
+.hotel-admin-dashboard-title {
+	font-size: 2.5rem;
+	font-weight: bold;
+	letter-spacing: 4px;
+	color: #fff;
+	text-shadow: 0 2px 8px #b48a2c;
+}
+.hotel-admin-dashboard-subtitle {
+	font-size: 1rem;
+	color: #fff;
+	opacity: 0.8;
+	margin-top: 0.3rem;
+	letter-spacing: 2px;
+}
+
